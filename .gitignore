@@ -1,0 +1,12 @@
+# Python venv
+fastapi/venv/
+
+# Node modules
+nextjs/node_modules/
+
+# Environment variables
+fastapi/.env
+
+# OS / Editor files
+.DS_Store
+*.log
